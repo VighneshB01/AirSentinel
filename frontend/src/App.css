@@ -1,0 +1,19 @@
+/* Basic App styles */
+.App {
+  text-align: center;
+}
+
+/* Simple button styles */
+.btn-primary {
+  background-color: #3b82f6;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-primary:hover {
+  background-color: #2563eb;
+}
